@@ -1,0 +1,17 @@
+# 忽略 python 缓存
+__pycache__/
+*.pyc
+
+# 忽略本地录制的数据集 (根据你的路径修改)
+xhand_data/
+data/
+*.parquet
+*.rrd
+
+# 忽略虚拟环境
+venv/
+.env
+
+# 忽略 IDE 配置
+.vscode/
+.idea/
